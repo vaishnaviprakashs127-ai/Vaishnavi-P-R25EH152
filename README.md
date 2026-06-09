@@ -34,3 +34,32 @@ To run the application:
 ```bash
 ./graphics_editor.exe
 ```
+Workflow of the Program
+>Start the program.
+>Initialize the canvas with _.
+>Display the main menu.
+>User selects an operation.
+>Program accepts shape details from the user.
+>Selected shape is drawn on the canvas.
+>Canvas is displayed.
+>User can continue performing operations until Exit is selected.
+
+Project Overview
+>Developed a menu-driven 2D Graphics Editor using C.
+>Uses a 2D character array as the drawing canvas.
+>Canvas is initialized with _ (underscore).
+>Shapes are drawn using * (asterisk).
+>Supports:
+  Rectangle
+  Line
+  Circle
+  Triangle
+>Provides options to:
+ Add objects
+ Delete objects
+ Modify objects
+ Display the canvas
+
+ Conclusion
+
+The 2D Graphics Editor was developed in C using a 2D character array as the canvas. The program provides a menu-driven interface for drawing rectangles, lines, circles, and triangles. It supports adding, deleting, modifying, and displaying graphical objects. Concepts such as arrays, structures, functions, loops, and conditional statements were used to implement the editor. Git and GitHub were used for version control and daily project updates. The project demonstrates the fundamentals of computer graphics and modular programming in C.
