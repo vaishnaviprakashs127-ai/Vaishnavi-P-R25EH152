@@ -63,3 +63,7 @@ Project Overview
  Conclusion
 
 The 2D Graphics Editor was developed in C using a 2D character array as the canvas. The program provides a menu-driven interface for drawing rectangles, lines, circles, and triangles. It supports adding, deleting, modifying, and displaying graphical objects. Concepts such as arrays, structures, functions, loops, and conditional statements were used to implement the editor. Git and GitHub were used for version control and daily project updates. The project demonstrates the fundamentals of computer graphics and modular programming in C.
+
+Author
+Vaishnavi P
+R25EH152 
