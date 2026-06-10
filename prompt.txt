@@ -1,0 +1,13 @@
+1.In get_int(), what happens if the user enters a floating-point number like 3.7 when an integer is expected? 
+2.Why is clear_input_buffer() placed after the range validation check inside get_int(), but also called inside the else (invalid input) branch? What would break if it were only called once at the top of the loop?
+3.Does the program crash or show an error?
+4.What about the leftover .7 in the buffer?
+5.What is the purpose of the shapes.h header file and what declarations would it likely contain based on how it is used in main.c?
+6.Why is the Shape struct designed with a union inside it instead of declaring separate variables for each shape type?
+7.What does MAX_SHAPES control and what happens when the user tries to add a shape beyond that limit?
+8.Why does main() declare canvas[HEIGHT][WIDTH] as a local variable instead of a global variable?.
+9.What is the difference between add_shape_flow() passing &shape_count and modify_shape_flow() passing shape_count from main()?
+10.In add_shape_flow(), the new shape is built locally as Shape new_shape and then copied into list[*count]. Why is this approach used instead of directly filling list[*count]?
+11.The Shape struct uses a union for its parameters. What is the size of this union in memory and which shape type determines that size — and why?
+12.What would happen if clear_input_buffer() was removed from the code entirely — give a step by step scenario?
+13.Why does get_int() use an infinite while(1) loop instead of a fixed number of retries, and what are the advantages and disadvantages of this approach?
